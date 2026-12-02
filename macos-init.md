@@ -14,7 +14,7 @@
 ##  安装基础工具
 
 ```bash
-brew install git wget tree htop
+brew install git wget tree htop neovim
 ```
 
 ---
